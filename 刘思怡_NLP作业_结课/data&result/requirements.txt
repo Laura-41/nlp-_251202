@@ -1,0 +1,6 @@
+zhipuai
+openai
+dashscope
+requests
+python-Levenshtein
+jieba
